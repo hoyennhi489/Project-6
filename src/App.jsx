@@ -41,7 +41,7 @@ export default function App() {
       return;
     }
 
-    const isCorrect = selectedOption === currentQuestion.answer;
+    const isCorrect = selectedOption === currentQuestion.correctAnswer;
     if (isCorrect) {
       setScore(score + 1);
     }
